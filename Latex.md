@@ -3,7 +3,8 @@ The template for deliverable documents is [IEEE conferences template](http://www
 
 # Setting Latex environment in Ubuntu 14.04
 
+```
 $ sudo apt-get textworks
 $ sudo apt-get install texlive-fonts-recommended
-
+```
 
